@@ -7,14 +7,15 @@ const capturedImage = document.getElementById('capturedImage');
 const shirtImageContainer = document.getElementById('shirtImageContainer');
 const wearShirtButton = document.getElementById('wearShirtButton');
 const wearShirtContainer = document.getElementById('wearShirtContainer');
+ 
 
 // Shirt selection logic (URLs of shirt images stored locally)
 const shirtDatabase = {
-  'ABC123': "image/Shirt_1.png", 
-  'DEF456': "image/Shirt_2.png", 
-  'GHI789': "image/Shirt_3.png", 
-  'JKL123': "image/Shirt_4.png", 
-  'MNO456': "image/Shirt_5.png"
+  'ABC123': "images/Shirt_1.png", 
+  'DEF456': "images/Shirt_2.png", 
+  'GHI789': "images/Shirt_3.png", 
+  'JKL123': "images/Shirt_4.png", 
+  'MNO456': "images/Shirt_5.png"
 };
 
 let selectedShirtUrl = '';
@@ -129,6 +130,5 @@ if (wearShirtButton) {
 
 // Start the webcam when the page loads
 window.onload = startCamera;
-
 
 

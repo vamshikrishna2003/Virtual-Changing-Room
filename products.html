@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Changing Room - Products</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+
+    .top-banner {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .top-banner h1 {
+      font-size: 2rem;
+      color: #667eea;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .logout-btn {
+      background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .logout-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(238, 90, 82, 0.4);
+    }
+
+    .hero-section {
+      text-align: center;
+      padding: 4rem 2rem;
+      color: white;
+    }
+
+    .hero-section h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-section p {
+      font-size: 1.2rem;
+      margin-bottom: 3rem;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    .categories-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .category-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .category-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+
+    .category-icon {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .category-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #333;
+    }
+
+    .category-description {
+      color: #666;
+      margin-bottom: 1.5rem;
+    }
+
+    .category-count {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    @media (max-width: 768px) {
+      .top-banner {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero-section h2 {
+        font-size: 2rem;
+      }
+
+      .categories-container {
+        grid-template-columns: 1fr;
+        padding: 0 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-banner">
+    <h1>Our Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="changingroom.html">Try-On</a>
+      <a href="login.html" id="loginLink">Login</a>
+      <button id="logoutButton" class="logout-btn" style="display:none;">Logout</button>
+    </nav>
+  </div>
+
+  <div class="hero-section">
+    <h2>Explore Our Collections</h2>
+    <p>Discover the perfect outfit for every occasion</p>
+    
+    <div class="categories-container">
+      <a href="shirts.html" class="category-card">
+        <span class="category-icon">👕</span>
+        <h3 class="category-title">Shirts</h3>
+        <p class="category-description">Classic and casual shirts for every style</p>
+        <span class="category-count">5 Products</span>
+      </a>
+
+      <a href="pants.html" class="category-card">
+        <span class="category-icon">👖</span>
+        <h3 class="category-title">Pants</h3>
+        <p class="category-description">Comfortable pants and trousers</p>
+        <span class="category-count">4 Products</span>
+      </a>
+
+      <a href="jackets.html" class="category-card">
+        <span class="category-icon">🧥</span>
+        <h3 class="category-title">Jackets</h3>
+        <p class="category-description">Stylish outerwear for all seasons</p>
+        <span class="category-count">4 Products</span>
+      </a>
+
+      <a href="shoes.html" class="category-card">
+        <span class="category-icon">👟</span>
+        <h3 class="category-title">Shoes</h3>
+        <p class="category-description">Footwear for every occasion</p>
+        <span class="category-count">6 Products</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Authentication state
+    let isLoggedIn = false;
+
+    // Authentication functions
+    function checkAuthStatus() {
+      const loginLink = document.getElementById('loginLink');
+      const logoutButton = document.getElementById('logoutButton');
+      
+      if (isLoggedIn) {
+        loginLink.style.display = 'none';
+        logoutButton.style.display = 'inline-block';
+      } else {
+        loginLink.style.display = 'inline-block';
+        logoutButton.style.display = 'none';
+      }
+    }
+
+    document.getElementById('logoutButton').addEventListener('click', function() {
+      isLoggedIn = false;
+      checkAuthStatus();
+      alert('Logged out successfully!');
+    });
+
+    // Initialize page
+    document.addEventListener('DOMContentLoaded', function() {
+      checkAuthStatus();
+    });
+  </script>
+</body>
+</html>
